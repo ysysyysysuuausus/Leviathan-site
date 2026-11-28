@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d11">
+  <meta name="description" content="LEVIATHAN — сайт фракции Minecraft. Информация, состав, участники, история и набор.">
+  <title>LEVIATHAN — Главная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5.3.0">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="LEVIATHAN — главная">
+      <img src="logo.png" alt="Логотип Leviathan">
+      <span>LEVIATHAN</span>
+    </a>
+    <div class="topbar-right">
+      <a class="top-discord" href="https://discord.gg/t3kE82qYa" target="_blank" rel="noopener noreferrer">DISCORD</a>
+      <button class="menu-button" id="menuBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-shade" id="drawerShade"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">Меню</div>
+        <div class="drawer-sub"><i></i> LEVIATHAN COMMUNITY</div>
+      </div>
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Закрыть меню">×</button>
+    </div>
+
+    <div class="visitor-card">
+      <div class="visitor-logo"><img src="logo.png" alt=""></div>
+      <div class="visitor-copy"><strong>Гость</strong><span>Фракция LEVIATHAN</span></div>
+      <span class="visitor-chevron">⌄</span>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Навигация">
+      <a class="nav-main" href="#/home" data-route="home"><span class="nav-icon">⌂</span><span>Главная</span></a>
+      <a class="nav-main" href="#/map" data-route="map"><span class="nav-icon">▦</span><span>Карта мира</span></a>
+
+      <div class="nav-group">
+        <button class="nav-group-toggle is-open" type="button" data-group="wiki" aria-expanded="true"><span class="nav-icon">▤</span><span>Вики</span><b>⌄</b></button>
+        <div class="nav-submenu is-open" data-submenu="wiki">
+          <a href="#/about" data-route="about"><i class="nav-square"></i><span><strong>Введение</strong><small>Информация о фракции</small></span></a>
+          <a href="#/kmd" data-route="kmd"><i class="nav-square"></i><span><strong>КМД состав</strong><small>Руководящие должности</small></span></a>
+          <a href="#/departments" data-route="departments"><i class="nav-square"></i><span><strong>Отделы</strong><small>Направления деятельности</small></span></a>
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-group-toggle" type="button" data-group="community" aria-expanded="false"><span class="nav-icon">♧</span><span>Сообщество</span><b>⌄</b></button>
+        <div class="nav-submenu" data-submenu="community">
+          <a href="#/players" data-route="players"><i class="nav-square"></i><span><strong>Участники</strong><small>Список игроков фракции</small></span></a>
+          <a href="#/join" data-route="join"><i class="nav-square"></i><span><strong>Набор</strong><small>Как присоединиться</small></span></a>
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <button class="nav-group-toggle" type="button" data-group="chronicle" aria-expanded="false"><span class="nav-icon">▣</span><span>История</span><b>⌄</b></button>
+        <div class="nav-submenu" data-submenu="chronicle">
+          <a href="#/history" data-route="history"><i class="nav-square"></i><span><strong>Хронология</strong><small>События и этапы</small></span></a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="drawer-socials">
+      <a href="https://discord.gg/t3kE82qYa" target="_blank" rel="noopener noreferrer" aria-label="Discord">◉</a>
+    </div>
+  </aside>
+
+  <main id="app" class="app" aria-live="polite">
+    <section class="loading-state"><img src="logo.png" alt=""><p>Загрузка LEVIATHAN…</p></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-brand" href="#/home"><img src="logo.png" alt=""><span>LEVIATHAN</span></a>
+      <span class="footer-motto">THE TIDE IS RISING</span>
+    </div>
+    <div class="footer-bottom"><span>Minecraft faction • Fan-made website</span><span>© LEVIATHAN</span></div>
+  </footer>
+
+  <script src="app.js?v=5.3.0" defer></script>
+</body>
+</html>
