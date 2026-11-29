@@ -62,7 +62,13 @@
       "role": "Добытчик",
       "description": "--Участник фракции--",
       "skin": "zellan_0.png"
-    }
+    },
+    {
+      "nickname": "Dragon_Godfri",
+      "role": "Строитель",
+      "description": "--Участник фракции--",
+      "skin": "Dragon_Godfri.png"
+}  
   ],
   "links": {
     "discord": "https://discord.gg/t3kE82qYa"
