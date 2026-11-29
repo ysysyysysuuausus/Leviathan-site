@@ -79,7 +79,7 @@
     ];
     return '<section class="hero">' +
       '<img class="hero-logo" src="logo.png" alt="Логотип Leviathan">' +
-      '<div class="eyebrow">MINECRAFT FACTION • COMMUNITY</div>' +
+      '<div class="eyebrow">Leviathan • <3</div>' +
       '<h1>' + escapeHtml(data.heroTitle || 'LEVIATHAN') + '</h1>' +
       '<p>' + escapeHtml(data.heroText || '') + '</p>' +
       '<div class="hero-actions"><a class="button" href="#/join">Вступить во фракцию</a><a class="button outline" href="#/about">О фракции</a></div>' +
